@@ -16,3 +16,5 @@ jobs:
         run: python scripts/check_result_ledger.py
       - name: Conditional event-lead source-only regression tests
         run: python reproducibility/2026-11-event-lead/test_certificate_guard.py -v
+      - name: Manuscript-derived summary presentation integrity
+        run: python scripts/check_manuscript_sync.py

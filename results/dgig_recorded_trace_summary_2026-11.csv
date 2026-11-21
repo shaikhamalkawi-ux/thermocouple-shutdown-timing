@@ -1,0 +1,26 @@
+study,analysis,metric,value,unit,denominator,source_in_manuscript,qualification
+Weber,primary,physical_heating_runs,6,runs,6,Materials_and_Methods,One apparatus
+Weber,primary,alternative_sensor_run_comparisons,24,comparisons,24,Materials_and_Methods,Four alternatives per each of six runs; dependent comparisons
+Weber,nearest_80mm,minimum_first_crossing_lead_vs_logged_off,23.59,min,6,Results,Reconstructed crossing; not enacted shutdown
+Weber,nearest_80mm,maximum_first_crossing_lead_vs_logged_off,31.12,min,6,Results,Reconstructed crossing; not enacted shutdown
+Weber,LORO,median_raw_temperature_RMSE,61.908,degC,6,Results,Six leave-one-run-out test folds
+Weber,LORO,median_affine_temperature_RMSE,19.747,degC,6,Results,Six leave-one-run-out test folds
+Weber,LORO,median_causal_temperature_RMSE,15.949,degC,6,Results,Six leave-one-run-out test folds
+Weber,LORO,median_isotonic_temperature_RMSE,3.262,degC,6,Results,Six folds; only four observed first crossings
+Weber,LORO,median_raw_first_event_error,26.143,min,6,Results,Against reconstructed source first crossing
+Weber,LORO,median_affine_first_event_error,31.066,min,6,Results,Against reconstructed source first crossing
+Weber,LORO,median_causal_first_event_error,30.598,min,6,Results,Against reconstructed source first crossing
+Weber,LORO,affine_RMSE_better_event_error_worse,6,runs,6,Results,Paired folds on one apparatus
+Weber,isotonic,observed_first_crossings,4,runs,6,Results,Two right-censored
+Weber,isotonic,right_censored_first_crossings,2,runs,6,Results,No unobserved crossing times imputed
+Weber,D50,Test5_RMSE_reduction,94.96,percent,1,Results,Source deadline missed; crossing right-censored
+Weber,D50,Test9_RMSE_reduction,96.03,percent,1,Results,Source deadline missed; crossing right-censored
+Chile,imported_rule,physical_source_records,4,records,4,Materials_and_Methods,Not Weber-type controller validation
+Chile,imported_rule,dependent_pair_run_comparisons,168,comparisons,168,Results,Four records times 42 ordered pairs
+Chile,imported_rule,RMSE_better_event_error_worse,139,comparisons,168,Results,Imported mathematical predicate; not a logged control action
+Chile,imported_rule,both_errors_better,18,comparisons,168,Results,Dependent comparisons
+Chile,imported_rule,RMSE_worse_event_error_better,5,comparisons,168,Results,Dependent comparisons
+Chile,imported_rule,both_errors_worse,6,comparisons,168,Results,Dependent comparisons
+Chile,imported_rule,bracket_separated_conflicts,31,comparisons,139,Results,Native crossing brackets
+Chile,imported_rule,conflicts_with_supported_event_history,22,comparisons,31,Results,Complete mapped-event search history within training support
+Chile,imported_rule,conflicts_with_supported_full_record,21,comparisons,31,Results,Also complete scored candidate record within training support

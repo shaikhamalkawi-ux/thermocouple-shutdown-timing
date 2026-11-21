@@ -47,3 +47,7 @@ The research-code snapshot is pinned at [commit `4b16d30aabe5c549cc27073ad8c7102
 **No license is granted by visibility alone.** Authorship, contributor permissions, and software redistribution rights remain to be resolved. Original Weber/VESPA raw measurements, restricted NIST/PCM source materials, private correspondence and article-preparation drafts are excluded. Do not infer population-level validity, safety, physical energy savings, or prospective controller equivalence from the public calculations.
 
 See [reproducibility scope](docs/REPRODUCIBILITY_SCOPE.md), [data sources](docs/DATA_SOURCES.md), [license status](reproducibility/2026-11/LICENSE_STATUS.md) and [citation/version](reproducibility/2026-11/CITATION_AND_VERSION.md).
+
+## Public manuscript-summary synchronization (22 November 2026)
+
+A [25-row, manuscript-facing derived-result summary](results/dgig_recorded_trace_summary_2026-11.csv) and a [stdlib consistency checker](scripts/check_manuscript_sync.py) now accompany the previously published 24 Weber and two D50 rounded-result rows. [Source and release boundaries](docs/DGIG_PUBLIC_DATA_SYNC_2026-11-22.md) identify the official Weber, Chile, NIST, PCM-TES and VESPA sources and explain which original bytes and unreleased code are **not** hosted here. Run `python scripts/check_manuscript_sync.py` to check presentation consistency; this is **not** an independent full raw-data replay, Chile-controller validation, or physical sensor-substitution experiment. The earlier source-only snapshots remain pinned and unchanged.
