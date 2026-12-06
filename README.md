@@ -54,9 +54,10 @@ A [25-row, manuscript-facing derived-result summary](results/dgig_recorded_trace
 
 ## Interactive DGIG certificate explorer (December 2026)
 
-- [Browser application source](docs/index.html): download the raw HTML and open locally; no installation or account is required.
+- **HTML application (public, no Python required):** [open the application file](docs/index.html) and use GitHub's Download raw file control, then open `index.html` in a browser. [Direct raw HTML](https://raw.githubusercontent.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/main/docs/index.html) is also publicly accessible as a file.
+- Python is reserved for scientific verification and replay, not for the browser interface.
 - [Worked synthetic examples and exact-rational verifier](reproducibility/2026-12-dgig-demo/README.md).
 - [Original data access register](reproducibility/2026-12-dgig-demo/SOURCE_ACCESS.md).
-- Intended hosted address: https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/ — GitHub Pages activation and live availability must be verified before citing this as an operational website.
+- **Hosted website status (6 December 2026):** GitHub reports Pages disabled. The intended website address is `https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/`; it is not an operational application link until Pages is enabled and checked. The downloadable HTML above is the current public access route.
 
 At the default threshold of 80 °C and two hypothetical error radii of 0.35 K, the first example exhibits a conflicting pair with base observations and with the latest additional reading, but full additional history separates that pair. The second example remains ambiguous with full history. These are synthetic pedagogical examples, not industrial validation or a safety certificate. Existing public research code and source access restrictions are unchanged.
