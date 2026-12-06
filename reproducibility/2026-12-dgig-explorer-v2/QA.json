@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "html_commit": "507a8c0950dc8a6bf3701737025e90bd88491b2c",
+  "html_git_blob": "c08dd62345539d53da61f486b00382863f0f33ed",
+  "html_sha256": "012c30e5e204111228f9704aaacc07e62998db660d035336f64680c5f3fd0b82",
+  "exact_event_set_cases": 3100,
+  "nested_menu_configurations": 55566,
+  "browser": "Chromium",
+  "ui_integration": "PASS",
+  "json_csv_export": "PASS",
+  "custom_input_and_invalid_input": "PASS",
+  "mobile_no_document_overflow": "PASS",
+  "external_network_requests": 0,
+  "js_errors": [],
+  "github_pages_deployment_run": 47650319259,
+  "github_pages_deployment": "success",
+  "scope": "Local browser execution of byte-identical HTML, not live-URL browser or industrial raw-data replay"
+}
