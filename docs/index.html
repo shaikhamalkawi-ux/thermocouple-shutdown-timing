@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DGIG | Thermal first-event certificate explorer</title>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#142538;background:#f3f6f9;line-height:1.5}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:26px 22px 48px}header{background:#142c42;color:white;padding:32px 22px}header>div{max-width:1056px;margin:auto}h1{font-size:clamp(1.55rem,3.6vw,2.5rem);line-height:1.15;margin:8px 0}h2{font-size:1.18rem;margin:0 0 12px}h3{font-size:1.03rem;margin:0 0 8px}.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#99ded4}.intro{max-width:780px;margin:12px 0 0;color:#e4edf5}.panel{background:white;border:1px solid #d8e1e9;border-radius:12px;padding:20px;margin:18px 0}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}label{display:block;font-weight:650}select,input[type=range]{width:100%;margin:10px 0}select,button{font:inherit;padding:8px 10px;border:1px solid #a4b2c0;border-radius:6px;background:white;color:#142538}button{cursor:pointer}button:focus,select:focus,input:focus{outline:3px solid #4ea699;outline-offset:2px}input{accent-color:#087d78}.small{font-size:.87rem;color:#506174}.outputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.metric{border:1px solid #d7e0e7;border-radius:8px;padding:13px}.metric strong{display:block;font-size:1.16rem}.warn{color:#9a480a}.good{color:#17674f}.neutral{color:#506174}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:550px;font-variant-numeric:tabular-nums}th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #e1e7ed}th:first-child,td:first-child{text-align:left}thead th{background:#edf2f6}td.sep{background:#e1f1e9;font-weight:700}svg{width:100%;height:auto;display:block}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem}.swatch{display:inline-block;width:20px;height:4px;vertical-align:middle;margin-right:5px}.a{background:#116caa}.b{background:#b35321}.q{background:#506174}.note{border-left:4px solid #087d78;padding:10px 12px;background:#edf6f5}a{color:#07578a}footer{font-size:.85rem;color:#506174}output{font-weight:700}p{margin:8px 0 12px}code{overflow-wrap:anywhere}#status{font-size:1.1rem;font-weight:700}
+</style>
+</head>
+<body><header><div><div class="eyebrow">DGIG · Synthetic worked example</div><h1>When do temperature measurements identify a first event?</h1><p class="intro">Explore two thermal-storage histories, an upward temperature threshold, and independent bounded measurement errors. A low temperature difference alone does not guarantee that the event decision is identifiable.</p></div></header>
+<main>
+<section class="panel"><h2>1. Choose the information available</h2><div class="controls">
+<div><label for="scenario">Synthetic case</label><select id="scenario"><option value="history">History resolves the pair</option><option value="overlap">Full history remains ambiguous</option></select><span class="small">Two illustrative histories, not measured plant data.</span></div>
+<div><label for="menu">Sensor information</label><select id="menu"><option value="base">Base sensor history only</option><option value="current">Base + latest extra reading</option><option value="history">Base + full extra history</option></select><span class="small">All information is available at minute 20.</span></div>
+<div><label for="q">Reference threshold: <output id="qv"></output></label><input id="q" type="range" min="7800" max="8200" step="5" value="8000"></div>
+<div><label for="d">Input error radius: <output id="dv"></output></label><input id="d" type="range" min="0" max="100" step="1" value="35"></div>
+<div><label for="e">Reference error radius: <output id="ev"></output></label><input id="e" type="range" min="0" max="100" step="1" value="35"></div>
+<div><button type="button" id="reset">Reset example</button><p class="small">Start at 80 °C and 0.35 K for both radii. Switch from the current reading to full history.</p></div>
+</div></section>
+<section class="panel" aria-live="polite"><h2>2. Certificate results</h2><div class="outputs">
+<div class="metric"><span class="small">Possible first events — A</span><strong id="ea"></strong></div><div class="metric"><span class="small">Possible first events — B</span><strong id="eb"></strong></div><div class="metric"><span class="small">Strict reference-label stability</span><strong id="stable"></strong></div><div class="metric"><span class="small">Selected observation boxes</span><strong id="box"></strong></div></div><p id="status"></p><p id="explanation"></p><p id="bounds" class="small"></p><p class="note">A single shared observation with opposite stable event labels certifies non-identifiability for this pair. Separation excludes this pair's ambiguity only; it does not certify identification over every possible plant trajectory.</p></section>
+<section class="panel"><h2>3. Reference temperatures and threshold</h2><div class="legend"><span><i class="swatch a"></i>Case A</span><span><i class="swatch b"></i>Case B</span><span><i class="swatch q"></i>Threshold</span><span>Shaded bands: reference error radius</span></div><svg id="chart" viewBox="0 0 760 285" role="img" aria-label="Two reference temperature histories, uncertainty bands, and threshold"></svg><p class="small">The plotted lines join native samples for readability; event times are evaluated only at 0, 10 and 20 minutes. C means no threshold crossing by the final sample (right-censored).</p></section>
+<section class="panel"><h2>4. Selected observation coordinates</h2><p class="small">All entries are synthetic temperatures in °C. Highlighted gaps exceed twice the input radius; any one such gap separates the closed boxes.</p><div class="tablewrap"><table><thead><tr><th>Coordinate</th><th>A centre</th><th>B centre</th><th>Absolute gap (K)</th><th>Common interval (°C)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><h2>5. Mathematical contract</h2><p>For a sampled trace x and threshold q, a first event at sample i is possible when all earlier lower endpoints are strictly below q and the upper endpoint at i reaches q. Censoring is possible when all lower endpoints are below q. The intervals are independent; no physical dynamics are imposed.</p><p>For two selected observation vectors a and b with a common componentwise radius d, their closed boxes intersect exactly when max |aᵢ − bᵢ| ≤ 2d. Equality is overlap. The strict reference margin u = min(max A − q, q − max B, q − A₀) guarantees opposite post-start prefix labels when e &lt; u. A fixed pair gives a conflict certificate exactly when d ≥ max |aᵢ − bᵢ|/2 and e &lt; u under these tests.</p><p>All inputs and comparisons are represented in integer hundredths of a degree. This is a pedagogical specialization of the manuscript's bounded first-event and prefix-overlap arguments; it is not a fitted controller, a plant energy model, or a full reproduction of the industrial study. No industrial safety decision should rely on this demonstration.</p></section>
+<footer><p><a href="https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing">Public DGIG source repository</a> · <a href="https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/tree/main/reproducibility/2026-12-dgig-demo">Example inputs, independent verification and source notes</a></p><p>Standalone HTML. No external JavaScript, backend, tracking, or data upload. Research demonstration only.</p></footer>
+</main><script>
+// DGIG educational example; integer hundredths of a degree Celsius/K.
+const cases={
+  history:{name:"A history measurement resolves the pair",A:{ref:[7700,7920,8100],base:[7500,7700,7840],extra:[7500,7600,7810]},B:{ref:[7710,7880,7920],base:[7520,7730,7860],extra:[7510,7700,7830]}},
+  overlap:{name:"Even the extra history is ambiguous",A:{ref:[7700,7920,8100],base:[7500,7700,7840],extra:[7500,7660,7810]},B:{ref:[7710,7880,7920],base:[7520,7730,7860],extra:[7510,7700,7830]}}
+};
+const times=[0,10,20];
+function firstSet(xs,q,e){
+  let still=true,possible=[];
+  for(let i=0;i<xs.length;i++){
+    if(still && xs[i]+e>=q)possible.push(i);
+    still=still && xs[i]-e<q;
+  }
+  if(still)possible.push("C");
+  return possible;
+}
+function coords(pair,menu){
+  const a=[...pair.A.base],b=[...pair.B.base];
+  if(menu==="current"){a.push(pair.A.extra[2]);b.push(pair.B.extra[2]);}
+  if(menu==="history"){a.push(...pair.A.extra);b.push(...pair.B.extra);}
+  return [a,b];
+}
+function certificate(pair,menu,q,d,e){
+  const [a,b]=coords(pair,menu);
+  const gap=Math.max(...a.map((v,i)=>Math.abs(v-b[i])));
+  const u=Math.min(Math.max(...pair.A.ref)-q,q-Math.max(...pair.B.ref),q-pair.A.ref[0]);
+  const stable=e<u,overlap=gap<=2*d;
+  return {gap,u,stable,overlap,conflict:stable&&overlap,
+    A:firstSet(pair.A.ref,q,e),B:firstSet(pair.B.ref,q,e),
+    common:overlap?a.map((v,i)=>[Math.max(v-d,b[i]-d),Math.min(v+d,b[i]+d)]):[],
+    separation:a.map((v,i)=>Math.abs(v-b[i])>2*d)};
+}
+const $=id=>document.getElementById(id),fmt=x=>(x/100).toFixed(2);
+function showSet(s){return s.map(i=>i==="C"?"C":times[i]+" min").join(", ");}
+function update(){
+ const pair=cases[$("scenario").value],menu=$("menu").value,q=+$("q").value,d=+$("d").value,e=+$("e").value;
+ $("qv").textContent=fmt(q)+" °C";$("dv").textContent=fmt(d)+" K";$("ev").textContent=fmt(e)+" K";
+ const z=certificate(pair,menu,q,d,e);
+ $("ea").textContent=showSet(z.A);$("eb").textContent=showSet(z.B);
+ $("stable").textContent=z.stable?"Opposite labels fixed":"Strict test not met";$("stable").className=z.stable?"good":"neutral";
+ $("box").textContent=z.overlap?"Overlap":"Disjoint";$("box").className=z.overlap?"warn":"good";
+ $("status").textContent=!z.stable?"No strict opposing-label certificate at these settings.":z.conflict?"Conflict certified: the pair cannot be distinguished.":"This opposing-label pair is separated.";
+ $("status").className=z.conflict?"warn":z.stable?"good":"neutral";
+ $("explanation").textContent=z.conflict?"At least one identical selected observation is consistent with both histories, although one has a post-start event and the other has none by minute 20. Any deterministic binary decision from these observations alone must fail on at least one of the two histories.":z.stable?"At least one selected coordinate separates the observation boxes. The fixed-pair obstruction is removed, not a general identification guarantee.":"The strict post-start reference margin is not larger than the reference radius. No conflict is claimed even if the input boxes overlap.";
+ $("bounds").textContent="Critical input radius = "+(z.gap/200).toFixed(3)+" K (overlap at equality); strict reference upper radius = "+fmt(z.u)+" K (exclusive).";
+ const [a,b]=coords(pair,menu),names=times.map(t=>"Base, "+t+" min");
+ if(menu==="current")names.push("Extra, 20 min");if(menu==="history")names.push(...times.map(t=>"Extra, "+t+" min"));
+ $("rows").innerHTML=a.map((v,i)=>{const lo=Math.max(v-d,b[i]-d),hi=Math.min(v+d,b[i]+d);return "<tr><td>"+names[i]+"</td><td>"+fmt(v)+"</td><td>"+fmt(b[i])+"</td><td class='"+(z.separation[i]?"sep":"")+"'>"+fmt(Math.abs(v-b[i]))+"</td><td>"+(lo<=hi?"["+fmt(lo)+", "+fmt(hi)+"]":"Empty")+"</td></tr>";}).join("");
+ const ymin=Math.min(7600,q,...pair.A.ref.map(v=>v-e),...pair.B.ref.map(v=>v-e))-40,ymax=Math.max(8250,q,...pair.A.ref.map(v=>v+e),...pair.B.ref.map(v=>v+e))+40;
+ const X=i=>70+i*310,Y=v=>230-195*(v-ymin)/(ymax-ymin);
+ let s='<rect x="70" y="35" width="620" height="195" fill="#f9fbfc"/>';
+ for(let v=Math.ceil(ymin/100)*100;v<=ymax;v+=100){s+='<line x1="70" x2="690" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#dce4eb"/><text x="60" y="'+(Y(v)+4)+'" text-anchor="end" fill="#506174" font-size="12">'+(v/100)+'</text>';}
+ s+='<text x="13" y="22" fill="#506174" font-size="12">°C</text>';
+ for(let i=0;i<3;i++){s+='<text x="'+X(i)+'" y="253" text-anchor="middle" fill="#506174" font-size="13">'+times[i]+'</text>';}
+ s+='<text x="380" y="277" text-anchor="middle" fill="#506174" font-size="13">Native sample time (min)</text>';
+ for(const [xs,color] of [[pair.A.ref,"#116caa"],[pair.B.ref,"#b35321"]]){
+ const pts=xs.map((v,i)=>X(i)+","+Y(v+e)).concat(xs.map((v,i)=>X(i)+","+Y(v-e)).reverse()).join(" ");
+ s+='<polygon points="'+pts+'" fill="'+color+'" opacity=".11"/><polyline points="'+xs.map((v,i)=>X(i)+","+Y(v)).join(" ")+'" fill="none" stroke="'+color+'" stroke-width="3"/>';
+ xs.forEach((v,i)=>{s+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="5" fill="'+color+'"/>';});
+ }
+ s+='<line x1="70" x2="690" y1="'+Y(q)+'" y2="'+Y(q)+'" stroke="#506174" stroke-width="2" stroke-dasharray="7 5"/>';
+ $("chart").innerHTML=s;
+}
+["scenario","menu","q","d","e"].forEach(id=>$(id).addEventListener("input",update));
+$("reset").addEventListener("click",()=>{$("scenario").value="history";$("menu").value="base";$("q").value=8000;$("d").value=35;$("e").value=35;update();});
+update();
+</script></body></html>
