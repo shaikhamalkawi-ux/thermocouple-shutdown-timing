@@ -65,3 +65,7 @@ At the default threshold of 80 °C and two hypothetical error radii of 0.35 K, t
 ### Fixed-panel scientific verifier (December 2026)
 
 See the [exact-rational S41 companion](reproducibility/2026-12-fixed-panel/README.md) for standalone Python verification, the aggregate fixed-panel result table and the precise scope of the private ledger check. The interactive HTML remains the main public interface. No private witness ledger or raw industrial measurement is redistributed.
+
+### Synthetic spatial-value example
+
+The [S16 educational companion](reproducibility/2026-12-spatial-value/README.md) supplies an exact-rational verification program and a [101-row exact output table](reproducibility/2026-12-spatial-value/spatial_value_exact.csv). No measurements are used. This demonstrates a mathematical counterexample, not physical sensor performance.
