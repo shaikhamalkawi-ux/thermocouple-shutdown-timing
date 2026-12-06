@@ -69,3 +69,7 @@ See the [exact-rational S41 companion](reproducibility/2026-12-fixed-panel/READM
 ### Synthetic spatial-value example
 
 The [S16 educational companion](reproducibility/2026-12-spatial-value/README.md) supplies an exact-rational verification program and a [101-row exact output table](reproducibility/2026-12-spatial-value/spatial_value_exact.csv). No measurements are used. This demonstrates a mathematical counterexample, not physical sensor performance.
+
+### Explorer V2 (6 December 2026)
+
+[Open the upgraded HTML application](https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/). The [V2 documentation and browser verifier](reproducibility/2026-12-dgig-explorer-v2/README.md) give the two worked examples, custom CSV schema, exact first-event and overlap outputs, exports, and bounded local test results. The [tested HTML snapshot](https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/blob/507a8c0950dc8a6bf3701737025e90bd88491b2c/docs/index.html) is immutable. The interface uses no Python, server or data upload. Scientific reproduction remains separate.
