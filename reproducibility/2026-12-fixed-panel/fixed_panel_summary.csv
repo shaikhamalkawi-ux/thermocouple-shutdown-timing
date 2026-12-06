@@ -1,0 +1,5 @@
+site,witnesses,current_separable,history_separable,newly_separated,all_histories_overlap,hold_missing,history_subset_near,history_subset_mid,history_subset_deep,history_subset_near_mid,history_subset_near_deep,history_subset_mid_deep,history_subset_near_mid_deep
+DR2014,135,69,72,3,63,0,59,68,66,72,70,68,72
+HT2023,199,199,199,0,0,0,189,192,168,199,193,192,199
+HT2025,648,638,639,1,9,0,534,618,589,639,636,618,639
+ALL,982,906,910,4,72,0,782,878,823,910,899,878,910
