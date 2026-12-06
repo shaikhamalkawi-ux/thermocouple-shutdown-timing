@@ -5,7 +5,7 @@ A self-contained, synthetic demonstration of bounded first-event feasibility and
 ## Open the example
 
 - [Standalone browser app source](../../docs/index.html): download the raw HTML file and open it in any modern browser. It needs no packages, account, external JavaScript or server.
-- For the public website, enable GitHub Pages using main /docs (repository Settings → Pages). The hosted URL must be checked before claiming deployment.
+- [Launch the public HTML website](https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/). [GitHub Pages deployment](https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/actions/runs/47639505166) completed successfully on 6 December 2026. Standalone HTML remains available if browser access fails.
 - [Synthetic input data](example_inputs.csv), six rows across two constructed scenarios.
 - Independent exact-rational verification: `python verify_demo.py` (Python 3 standard library).
 
