@@ -51,3 +51,12 @@ See [reproducibility scope](docs/REPRODUCIBILITY_SCOPE.md), [data sources](docs/
 ## Public manuscript-summary synchronization (22 November 2026)
 
 A [25-row, manuscript-facing derived-result summary](results/dgig_recorded_trace_summary_2026-11.csv) and a [stdlib consistency checker](scripts/check_manuscript_sync.py) now accompany the previously published 24 Weber and two D50 rounded-result rows. [Source and release boundaries](docs/DGIG_PUBLIC_DATA_SYNC_2026-11-22.md) identify the official Weber, Chile, NIST, PCM-TES and VESPA sources and explain which original bytes and unreleased code are **not** hosted here. Run `python scripts/check_manuscript_sync.py` to check presentation consistency; this is **not** an independent full raw-data replay, Chile-controller validation, or physical sensor-substitution experiment. The earlier source-only snapshots remain pinned and unchanged.
+
+## Interactive DGIG certificate explorer (December 2026)
+
+- [Browser application source](docs/index.html): download the raw HTML and open locally; no installation or account is required.
+- [Worked synthetic examples and exact-rational verifier](reproducibility/2026-12-dgig-demo/README.md).
+- [Original data access register](reproducibility/2026-12-dgig-demo/SOURCE_ACCESS.md).
+- Intended hosted address: https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/ — GitHub Pages activation and live availability must be verified before citing this as an operational website.
+
+At the default threshold of 80 °C and two hypothetical error radii of 0.35 K, the first example exhibits a conflicting pair with base observations and with the latest additional reading, but full additional history separates that pair. The second example remains ambiguous with full history. These are synthetic pedagogical examples, not industrial validation or a safety certificate. Existing public research code and source access restrictions are unchanged.
