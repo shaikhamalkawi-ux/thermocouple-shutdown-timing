@@ -61,3 +61,7 @@ A [25-row, manuscript-facing derived-result summary](results/dgig_recorded_trace
 - **[Launch the interactive HTML application](https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/).** GitHub Pages was enabled and its [build and deployment](https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/actions/runs/47639505166) completed successfully on 6 December 2026. The deployment record confirms publication; direct browser-access verification was unavailable in the research workspace. The downloadable standalone HTML above remains an alternative.
 
 At the default threshold of 80 °C and two hypothetical error radii of 0.35 K, the first example exhibits a conflicting pair with base observations and with the latest additional reading, but full additional history separates that pair. The second example remains ambiguous with full history. These are synthetic pedagogical examples, not industrial validation or a safety certificate. Existing public research code and source access restrictions are unchanged.
+
+### Fixed-panel scientific verifier (December 2026)
+
+See the [exact-rational S41 companion](reproducibility/2026-12-fixed-panel/README.md) for standalone Python verification, the aggregate fixed-panel result table and the precise scope of the private ledger check. The interactive HTML remains the main public interface. No private witness ledger or raw industrial measurement is redistributed.
