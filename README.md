@@ -73,3 +73,14 @@ The [S16 educational companion](reproducibility/2026-12-spatial-value/README.md)
 ### Explorer V2 (6 December 2026)
 
 [Open the upgraded HTML application](https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/). The [V2 documentation and browser verifier](reproducibility/2026-12-dgig-explorer-v2/README.md) give the two worked examples, custom CSV schema, exact first-event and overlap outputs, exports, and bounded local test results. The [tested HTML snapshot](https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/blob/507a8c0950dc8a6bf3701737025e90bd88491b2c/docs/index.html) is immutable. The interface uses no Python, server or data upload. Scientific reproduction remains separate.
+
+
+### Explorer V3 — engineering workflow (8 December 2026)
+
+[Open Explorer V3](https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/). The [tested standalone HTML snapshot](https://github.com/shaikhamalkawi-ux/thermocouple-shutdown-timing/blob/5ed00f06bb9b6128f8a057eaf8b11715cf47a85d/docs/index.html) has Git blob `96b89aa7db874ad070f6eb22b28482e51d112c34` and SHA-256 `9605706dfaadeb9425827cd77da55bb367b8270833c141807722cb522c3f2f7c`.
+
+Four-step workflow: select a worked example or import an aligned CSV, specify threshold and justified error bounds, review a plain-language pair-specific outcome, and export evidence. The mapped importer accepts 2–2,000 rows, comma/semicolon/tab separators, 7–256 columns and up to 2 MB, with distinct explicit mappings of shared numeric time and six temperature columns. Confirm alignment and units before applying. Minutes or seconds are supported at two decimal places; the exact-template editor remains minute-based. The tool rejects invalid selected fields, duplicate/nonincreasing times, excessive precision and oversized tables instead of repairing or truncating them. Original numeric rows, mapping provenance and the complete selected coordinate witness remain in JSON/CSV; a readable text report is added. No data upload, interpolation or automatic alignment.
+
+Local Chromium regression: 3,100 enumerated exact first-event cases and 55,566 nested-menu configurations passed. Thirty additional checks passed, including 2,000 rows and a complete 4,000-coordinate witness, invalid input preservation, mapped seconds, report export, desktop/mobile layout and zero script exceptions or external requests. Arithmetic functions unchanged except the display of the declared time unit in coordinate labels. These are synthetic software tests, not a physical controller validation or an independent usability study.
+
+V3 remains a two-history, conditional interval-box explorer. A separated pair does not prove global identifiability, justify sensor removal, or certify operational safety. The research-stage D(W) extension is not implemented. No scientific result, manuscript, license, or private data release was changed. The immutable V2 snapshot and its verifier remain available above.
