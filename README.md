@@ -102,3 +102,8 @@ Local Chromium: 68 additional checks against an independent exact Fraction calcu
 Keep Readings and the seven headers; replace the example with 2–2,000 complete aligned numeric rows, elapsed minutes and Celsius, no formulas, no dates or macros, at most two meaningful decimal places, General or plain Number formatting. Upload the template, inspect the preview, confirm alignment and units, and apply. Set threshold and both error bounds separately. The workbook is parsed locally using bounded ZIP/OOXML intake and native browser decompression; older browsers and unsupported Excel variants can use CSV UTF-8 instead. No server upload, rounding, resampling or fabricated readings. A rejected import leaves the previous accepted analysis active.
 
 Local Chromium: 75 Excel checks including 20 refusal fixtures, exact download/reimport, 2,000 rows and 4,000-coordinate witness, provenance and export, mobile layout and zero external requests or script errors. The earlier 3,100 first-event, 55,566 menu, 30 CSV workflow and 68 tutorial checks were rerun successfully. The V3.1 scientific computation is unchanged. These tests do not establish all Excel implementations, independent human usability, or plant safety.
+
+
+## Ghassan_Malkawi — current public research companions (December 2026)
+
+[Browse the named research companion directory](Ghassan_Malkawi/README.md): window-label guarantees, finite mathematical conformance, a constructed joint-prefix example, conditional sampled-order checks, offline source-gate tests, and source components for the existing Explorer V3.2. The companion contains synthetic examples and inspectable code, not the private manuscript, restricted measurements or a full empirical replay. Existing rights and scientific scope are unchanged.

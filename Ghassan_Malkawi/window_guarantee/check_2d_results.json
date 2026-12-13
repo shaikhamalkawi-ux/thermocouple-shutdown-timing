@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "synthetic_cases": 600,
+  "two_cycle_cases": 328,
+  "windows_per_case": 5,
+  "independent_exact_optimum_comparisons": 3000,
+  "enumerated_training_compatible_map_instances_across_windows": 14585,
+  "violating_map_instances_across_windows": 7068,
+  "nonempty_negative_packing_cases": 1123,
+  "cases_with_strict_relaxation_reduction": 497,
+  "max_label_count": 6,
+  "scope": "constructed finite zero-radius, exact age + one current scalar; repeated map counts across windows, not physical tests"
+}

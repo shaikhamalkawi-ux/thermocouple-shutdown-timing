@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "seed": 20261208,
+  "synthetic_compatible_cases": 400,
+  "positive_radius_cases": 167,
+  "nonempty_training_cases": 218,
+  "two_cycle_cases": 148,
+  "enumerated_training_compatible_monotone_corner_models_total": 5126,
+  "max_models_one_case": 122,
+  "window_optimum_oracle_comparisons": 1563,
+  "exact_P10_endpoint_checks": 400,
+  "nested_window_monotonicity_checks": 4209,
+  "set_cover_reduction_comparisons": 224,
+  "max_observed_synthetic_label_savings": 4,
+  "synthetic_example": {
+    "train": [
+      [
+        [
+          3,
+          4,
+          4
+        ],
+        1
+      ],
+      [
+        [
+          3,
+          0,
+          1
+        ],
+        1
+      ]
+    ],
+    "cycles": [
+      [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          2,
+          4,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    ],
+    "radius": 0,
+    "L": [
+      0,
+      0
+    ],
+    "exact": 6,
+    "window": 2
+  },
+  "scope": "Constructed checks only; not historical EWH or field data; not proof of priority or replacement of proof."
+}

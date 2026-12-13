@@ -1,0 +1,4 @@
+minute,reference_A_C,reference_B_C,base_A_C,base_B_C,extra_A_C,extra_B_C
+0,77,77.1,75,75.2,75,75.1
+10,79.2,78.8,77,77.3,76.6,77
+20,81,79.2,78.4,78.6,78.1,78.3

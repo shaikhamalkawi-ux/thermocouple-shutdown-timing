@@ -1,0 +1,35 @@
+{
+  "all_pass": true,
+  "case_counts": {
+    "P10_relative_label_evidence": 404,
+    "P11_cover_equivalence": 1000,
+    "P11_extreme_lag": 21,
+    "P12_fault_separation": 240,
+    "P12_offset_representatives": 200,
+    "P1_quadratic_identity": 233,
+    "P2_weak_duality": 250,
+    "P3_sample_envelope": 63,
+    "P4_attainment": 152,
+    "P4_feasibility": 580,
+    "P4_projection_cost": 152,
+    "P5_attained_grid_case": 39,
+    "P5_infimum_approach": 200,
+    "P5_nonattained_grid_case": 161,
+    "P6_box_compatibility": 700,
+    "P7_event_sets": 1960,
+    "P8_joint_earliest": 490,
+    "P9_bottleneck": 490,
+    "P9_joint_nesting": 230,
+    "P9_weak_invariance": 230,
+    "joint_projection_counterexample": 1
+  },
+  "monotone_maps_on_3x5_lattice": 56,
+  "scope": "Deterministic finite synthetic conformance cases; not measured thermal data, not a proof of unrestricted claims or a full source replay.",
+  "seed": 20261213,
+  "strata": {
+    "P10_positive_deficit": 341,
+    "P10_zero_deficit": 63,
+    "P8_feasible": 332,
+    "P8_infeasible": 158
+  }
+}
