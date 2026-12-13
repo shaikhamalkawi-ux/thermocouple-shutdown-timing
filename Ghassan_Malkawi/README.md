@@ -15,3 +15,8 @@ This named directory collects inspectable research code and synthetic teaching e
 Run the standard-library verifiers with Python 3.11+: `python window_guarantee/check_window_evidence.py`, `python window_guarantee/check_2d.py`, `python finite_conformance/verify_small_models.py`, `python worked_examples/check_joint_example.py`, `python sampled_order/check_interval_order.py`, and `python source_gate/test_inventory.py`.
 
 The code and teaching examples are made available for scholarly inspection under the existing repository's release boundaries. Public visibility grants no new general software reuse licence. No unpublished manuscript, private review files, raw measurements, third-party datasets, publisher PDFs, private correspondence, or full private evidence ledgers are included. The mathematical development and publication approval remain distinct; no claim of independent field validation, full raw-data reproduction, acceptance, or DOI is made. See the repository's source-access and licence-status documentation.
+
+
+## Current Explorer V4
+
+[Open the application](https://shaikhamalkawi-ux.github.io/thermocouple-shutdown-timing/Ghassan_Malkawi/) or [download the self-contained HTML](explorer_v4/index.html). The additional finite teaching labs cover common-rule compatibility, D(W) window label requirements and conditional sampled-order bounds. They do not constitute new measured results or full physical validation. The earlier V3.2 source is preserved for reproduction. See the main repository README for scope and software smoke-test results.
