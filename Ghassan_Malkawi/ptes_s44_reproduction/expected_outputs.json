@@ -1,0 +1,32 @@
+{
+  "r2": {
+    "all_strict_pairs_ref0.csv.gz": "525e1249b0d29d04bccc93d14741c9698d7da7082121dcde05916b2aa1d606d3",
+    "box_witnesses.json": "23df4c4a6174d35fe7642c5ad04d276b2763214f69cbafa5ad247d0ef1b9cbca",
+    "constraint_frontier_checks.csv": "076eef97316ae6a176aaadec86adfb7fa68517c8a442b1475b466f159b6abc9e",
+    "design_failures_by_stratum.csv": "7df2a5d88b22c14aac69f8c54958d07f736669b29891918786063fb6c7ae209e",
+    "design_profile_optima.csv": "f6e661b8f700065ca901538f8ccb8a4c592b08219720092abca13c2128013f74",
+    "design_summary.json": "e3419fa1d032fa55bcbea98d85216933e2b46b22cd8e7c384c8989a95892061c",
+    "expanded_by_stratum.csv": "907fc4d57c21b2fa51f9aae0acb7bee85ced343c2e64df31762a50b94fc36a56",
+    "expanded_minimal_obstructions.csv": "397ce82dfc9c8905c93315b1d1e8f8b316b527d566f0d4635a0d57ee20d1ba66",
+    "independent_design_verification.json": "08ccab0aadf93e7e8c08714d2ce9cc1894931d4115488dc892087c5be86d89bc",
+    "independent_pair_verification.json": "6949d328052f3ec4f5fefc7863020159c0f1f2f6544bf6bcffc345bd67de7699",
+    "matched_two_role_comparison.csv": "78e42c3808610685608dd713fef686c324c5849074cdaed2867aac41bbe48067",
+    "reference_cohorts.csv": "4ad81e7ca2f6ccfd0494df6eb6fbb40fd9a013f71d133ff3c72965d84b2fc92c",
+    "reference_vs_input_sensitivity.csv": "46480704a0ad9167543e1ea6be624211e45e92f8434323ac13f7dbe8d8ec3544",
+    "retrofit_subsets.csv": "5895e01cd709dd68dcccf2c47d4cb340a46ec60e9c2079f3d8ebf1025e92726d",
+    "rmse_HT2024.csv": "dd4e96d14582b47b74b7ee10e6639b075a5b02b45b2117663e2cb4225c2aaee6",
+    "separation_margins.csv": "8e4ad9deaa1de3230f636abec35bda93bace4c46af0bbc4fc3ec7f21e5e61761",
+    "synthetic_claim_checks.json": "8043d0c3fd7b24a2d50f783abe7c0ab8cf67e88c54ba42c8735eff6e38b8952a",
+    "timing_library_diagnostic.csv": "8b2cdc09327f400a6c3995f8ba26aa39d2268e3f9f67b8a1d2600ff93a5b6ed1",
+    "timing_library_witnesses.csv": "851f64aec8e9176de66007bfee6d431863eb59f7e301a4177e29cfd6c72caf7a",
+    "uniform_menu_suprema.csv": "50fbf1765d2530450a566c9c8e079f47b70800def7bfeff417d0fe7d590dabf4",
+    "zero_conflict_pareto.csv": "a9c7f0df6bae6521eea96ecbf51badff167572194aef855342efe2ae61b527c4"
+  },
+  "r3": {
+    "aggregate_results.csv": "4ea47b504d753fe2c3d785cf9e094ddcede9e103ca3aab42da1768ec8a103c00",
+    "hypothesis_certificate_ledger.csv.gz": "8191ebc13839e9fe21202e722ba696d18a706c653274db253d17fe50be4fa37c",
+    "known_cohort_transfer.csv": "cfc93a5e08910e113ed782f1311ffdd9149aec5ab7345133b79c1d56faa7d9c3",
+    "stratum_results.csv": "11233a4a4a941a960a146c752444d9bb3a2e9f923e8c40eff1a1d0dd9a32a369",
+    "triple_examples.json": "0b954910592e52dd39dea19d8acb8f17248a42157253008fe7e1631859aeaffc"
+  }
+}

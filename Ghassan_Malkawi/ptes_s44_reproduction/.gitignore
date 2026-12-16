@@ -1,0 +1,10 @@
+source_projection/
+results/
+timing_results/
+raw/
+*.csv
+*.gz
+*.part
+raw_intake_receipt.json
+replay_receipt.json
+__pycache__/

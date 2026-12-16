@@ -1,0 +1,125 @@
+[
+  {
+    "site": "DR2014",
+    "repository": "PitStorages/DronninglundData",
+    "path": "data/Dronninglund_treated_data_and_flow_rates_2014.csv",
+    "git_blob": "ee576d4f73ae84a3c9a81c73b698151e647e10ab",
+    "sha256": "4269d29d5ab63f4aa522653459f2c6e5418133e8faed077dc78a5c761e09cd4b",
+    "bytes": 46720102,
+    "rows": 52554,
+    "first": "2014-01-01 01:00:00+01:00",
+    "last": "2014-12-31 23:50:00+01:00",
+    "interval_s": 600,
+    "columns": [
+      "base",
+      "near",
+      "mid",
+      "deep",
+      "reference"
+    ],
+    "flow_cut_m3_h": 5,
+    "prefix_max_rows": 12,
+    "counts": {
+      "top_admitted": 386,
+      "top_short": 348,
+      "bottom_admitted": 282,
+      "bottom_short": 235
+    },
+    "body_sha256": "d1430d160d32221d9f6e1bd0f2c4eafaff0f9e21f21eb6938460d604258d1f6b",
+    "provider_commit": "f5e8f446fc876b3cad048cb3628dd78d35db0f3e",
+    "download_url": "https://raw.githubusercontent.com/PitStorages/DronninglundData/f5e8f446fc876b3cad048cb3628dd78d35db0f3e/data/Dronninglund_treated_data_and_flow_rates_2014.csv"
+  },
+  {
+    "site": "HT2023",
+    "repository": "PitStorages/HojeTaastrupData",
+    "path": "Data/ptes_operation_data_hoje_taastrup_2023.csv",
+    "git_blob": "c297963c476dcc7030da6e35b4979852c99d4a3e",
+    "sha256": "1b561c08d412dfae82d6f658f94da7ec01fcb9329b683ea395edffa5df8aeece",
+    "bytes": 36723512,
+    "rows": 51414,
+    "first": "2023-01-08 23:00:00+00:00",
+    "last": "2023-12-31 23:50:00+00:00",
+    "interval_s": 600,
+    "columns": [
+      "base",
+      "near",
+      "mid",
+      "deep",
+      "reference"
+    ],
+    "flow_cut_m3_h": 5,
+    "prefix_max_rows": 12,
+    "counts": {
+      "top_temperature_incomplete": 20,
+      "bottom_temperature_incomplete": 118,
+      "top_admitted": 135,
+      "bottom_short": 11,
+      "top_short": 17,
+      "bottom_admitted": 42
+    },
+    "body_sha256": "04c4ea89719e3704ce28ba64a4a88ba3ebb13a0b71e825809f7f99fd1436ecbe",
+    "provider_commit": "b189595b6b7fc6cad816ba852d87235d7fe4d98f",
+    "download_url": "https://raw.githubusercontent.com/PitStorages/HojeTaastrupData/b189595b6b7fc6cad816ba852d87235d7fe4d98f/Data/ptes_operation_data_hoje_taastrup_2023.csv"
+  },
+  {
+    "site": "HT2024",
+    "repository": "PitStorages/HojeTaastrupData",
+    "path": "Data/ptes_operation_data_hoje_taastrup_2024.csv",
+    "git_blob": "bc2b6a7a5e5e9d1d7fb453c7841e8457282b843f",
+    "sha256": "7f480341d0e09e7a841d53fd139a5f704962aff7f839f371b79afc95a693bbbe",
+    "bytes": 47606551,
+    "rows": 52704,
+    "first": "2024-01-01 00:00:00+00:00",
+    "last": "2024-12-31 23:50:00+00:00",
+    "interval_s": 600,
+    "columns": [
+      "base",
+      "near",
+      "mid",
+      "deep",
+      "reference"
+    ],
+    "flow_cut_m3_h": 5,
+    "prefix_max_rows": 12,
+    "counts": {
+      "top_admitted": 222,
+      "bottom_admitted": 222,
+      "bottom_short": 5,
+      "top_short": 75,
+      "bottom_temperature_incomplete": 3
+    },
+    "body_sha256": "51f55b22ae43755fd18c8485c54dcf4f71c2f2aefe3d6d66722a69b946101e2f",
+    "provider_commit": "b189595b6b7fc6cad816ba852d87235d7fe4d98f",
+    "download_url": "https://raw.githubusercontent.com/PitStorages/HojeTaastrupData/b189595b6b7fc6cad816ba852d87235d7fe4d98f/Data/ptes_operation_data_hoje_taastrup_2024.csv"
+  },
+  {
+    "site": "HT2025",
+    "repository": "PitStorages/HojeTaastrupData",
+    "path": "Data/ptes_operation_data_hoje_taastrup_2025.csv",
+    "git_blob": "14f19789622e45188ca9be559940ccdc404ffcfd",
+    "sha256": "cbfbc2849568a9ee1d37d1d264881a261abe77e2c306de074b789ec88e8bfc0a",
+    "bytes": 44546634,
+    "rows": 52560,
+    "first": "2025-01-01 00:00:00+00:00",
+    "last": "2025-12-31 23:50:00+00:00",
+    "interval_s": 600,
+    "columns": [
+      "base",
+      "near",
+      "mid",
+      "deep",
+      "reference"
+    ],
+    "flow_cut_m3_h": 5,
+    "prefix_max_rows": 12,
+    "counts": {
+      "bottom_admitted": 246,
+      "top_admitted": 205,
+      "top_short": 297,
+      "bottom_short": 66
+    },
+    "body_sha256": "14a7794b4a27d004df19fc997491f302119502bddc983a891fc655894c788f9c",
+    "provider_commit": "b189595b6b7fc6cad816ba852d87235d7fe4d98f",
+    "download_url": "https://raw.githubusercontent.com/PitStorages/HojeTaastrupData/b189595b6b7fc6cad816ba852d87235d7fe4d98f/Data/ptes_operation_data_hoje_taastrup_2025.csv"
+  }
+]
